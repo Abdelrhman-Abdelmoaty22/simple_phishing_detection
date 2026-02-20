@@ -1,0 +1,14 @@
+# Data Handling & Math
+pandas
+numpy
+
+# Machine Learning & Metrics
+scikit-learn
+xgboost
+
+# Deep Learning Framework
+tensorflow
+
+# Dataset Access (Hugging Face)
+datasets
+huggingface-hub
